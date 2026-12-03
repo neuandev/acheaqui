@@ -171,7 +171,7 @@ function App() {
       <header className="cabecalho">
         <div className="cabecalho-conteudo">
           <a className="marca" href="#inicio" aria-label="AcheAqui — início">
-            <span className="marca-icone" aria-hidden="true">📍</span>
+            <span className="marca-icone" aria-hidden="true"><img src="/robo-acheaqui.svg" alt="" /></span>
             <span>
               <strong>AcheAqui</strong>
               <small>Guia de Serviços Municipais — Banabuiú</small>
