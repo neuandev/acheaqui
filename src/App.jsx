@@ -214,6 +214,17 @@ function App() {
             </form>
 
             {historico.length === 0 && !carregando && (
+              <button
+                type="button"
+                className="sugestao-chat"
+                onClick={() => setPergunta('Quero saber sobre saúde')}
+              >
+                <span aria-hidden="true">♟</span>
+                Quero saber sobre saúde
+              </button>
+            )}
+
+            {historico.length === 0 && !carregando && (
               <div className="mensagem mensagem-assistente mensagem-boas-vindas" aria-live="polite">
                 <span className="avatar-mensagem" aria-hidden="true">🤖</span>
                 <p>Olá! Sou o assistente virtual do AcheAqui. Posso ajudar você a encontrar secretarias, unidades de saúde, escolas e serviços públicos de Banabuiú.</p>
