@@ -185,7 +185,33 @@ function App() {
         <section className="hero" aria-labelledby="titulo-boas-vindas">
           <div className="hero-mascote" aria-hidden="true">
             <span className="mascote-orbita">✦</span>
-            <span className="mascote-robo">🤖</span>
+            <svg className="mascote-ilustracao" viewBox="0 0 240 220" role="presentation">
+              <defs>
+                <linearGradient id="robo-corpo" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stopColor="#ffffff" />
+                  <stop offset="1" stopColor="#b9d9ff" />
+                </linearGradient>
+                <linearGradient id="robo-azul" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stopColor="#1688f5" />
+                  <stop offset="1" stopColor="#0750b5" />
+                </linearGradient>
+              </defs>
+              <ellipse cx="112" cy="198" rx="74" ry="10" fill="#78aee8" opacity=".2" />
+              <path d="M111 27V12" stroke="#0759bd" strokeWidth="8" strokeLinecap="round" />
+              <circle cx="111" cy="10" r="9" fill="#0877e8" />
+              <rect x="40" y="48" width="145" height="118" rx="48" fill="url(#robo-corpo)" stroke="#8dbcf0" strokeWidth="5" />
+              <rect x="53" y="66" width="120" height="79" rx="30" fill="#082d62" />
+              <ellipse cx="88" cy="105" rx="10" ry="17" fill="#42d7ff" />
+              <ellipse cx="139" cy="105" rx="10" ry="17" fill="#42d7ff" />
+              <path d="M94 128Q113 145 133 128" fill="none" stroke="#77e8ff" strokeWidth="6" strokeLinecap="round" />
+              <circle cx="32" cy="105" r="15" fill="url(#robo-azul)" stroke="#d7eaff" strokeWidth="5" />
+              <circle cx="193" cy="105" r="15" fill="url(#robo-azul)" stroke="#d7eaff" strokeWidth="5" />
+              <path d="M78 165L68 189Q67 198 78 201H143Q154 198 150 187L143 165" fill="url(#robo-corpo)" stroke="#8dbcf0" strokeWidth="4" />
+              <path d="M170 153Q183 139 194 149L207 163Q214 171 208 180L195 194Q185 204 174 194L159 179Q151 170 160 161Z" fill="url(#robo-corpo)" stroke="#8dbcf0" strokeWidth="4" />
+              <path d="M180 164L180 145Q180 133 191 133Q202 133 202 145V158L209 153Q219 147 225 156Q230 164 222 172L207 190" fill="url(#robo-corpo)" stroke="#8dbcf0" strokeWidth="4" strokeLinejoin="round" />
+              <path d="M103 181H128" stroke="#0b5db9" strokeWidth="8" strokeLinecap="round" />
+              <path d="M111 194L126 211L141 194" fill="none" stroke="#0b70d7" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
             <span className="mascote-pin">📍</span>
           </div>
 
@@ -219,7 +245,7 @@ function App() {
                 className="sugestao-chat"
                 onClick={() => setPergunta('Quero saber sobre saúde')}
               >
-                <span aria-hidden="true">♟</span>
+                <span aria-hidden="true">👤</span>
                 Quero saber sobre saúde
               </button>
             )}
