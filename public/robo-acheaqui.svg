@@ -1,16 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-labelledby="title desc">
-  <title id="title">Robô do AcheAqui</title>
-  <desc id="desc">Robô branco com visor escuro, olhos azuis sorridentes e duas antenas.</desc>
-  <g fill="none" stroke="#f7f8f8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M79 51 61 13" stroke-width="8"/>
-    <path d="m121 55 15-32" stroke-width="8"/>
-    <path d="M90 65 99 48 110 64" stroke-width="8"/>
-    <path d="M32 105c0-42 29-72 68-72s68 30 68 72v38c0 37-28 63-68 63s-68-26-68-63z" fill="#f7f8f8" stroke-width="5"/>
-    <path d="M31 88c-13 0-19 13-19 30v17c0 13 6 23 18 23M169 88c13 0 19 13 19 30v17c0 13-6 23-18 23" stroke-width="9"/>
-  </g>
-  <circle cx="59" cy="12" r="10" fill="#f7f8f8"/>
-  <circle cx="137" cy="21" r="9" fill="#f7f8f8"/>
-  <path d="M45 92c0-25 20-43 55-43s55 18 55 43v45c0 27-22 44-55 44s-55-17-55-44z" fill="#101b20"/>
-  <path d="M62 119c2-12 10-18 20-18s18 6 20 18M104 119c2-12 10-18 20-18s18 6 20 18" fill="none" stroke="#6ed7f5" stroke-linecap="round" stroke-width="9"/>
-  <path d="M91 184v21l18-13" fill="#f7f8f8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 211" role="img" aria-labelledby="title desc">
+<title id="title">Robô AcheAqui</title>
+<desc id="desc">Mascote branco com duas antenas, protetores laterais e visor escuro com olhos azuis sorridentes.</desc>
+<g fill="none" stroke="#f7f8f8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M83 49 68 15" stroke-width="8"/>
+  <path d="m116 49 14-27" stroke-width="8"/>
+  <path d="M91 61 100 47 109 61" stroke-width="8"/>
+</g>
+<circle cx="67" cy="13" r="9" fill="#f7f8f8"/>
+<circle cx="132" cy="20" r="8" fill="#f7f8f8"/>
+<path d="M43 99c0-37 25-62 57-62s57 25 57 62v38c0 31-23 52-57 52s-57-21-57-52z" fill="#f7f8f8"/>
+<path d="M43 83c-10 0-14 12-14 29v14c0 13 5 21 14 21M157 83c10 0 14 12 14 29v14c0 13-5 21-14 21" fill="none" stroke="#f7f8f8" stroke-width="9" stroke-linecap="round"/>
+<path d="M52 92c0-26 19-43 48-43s48 17 48 43v43c0 26-19 43-48 43s-48-17-48-43z" fill="#101b20"/>
+<g fill="none" stroke="#68d5f3" stroke-width="9" stroke-linecap="round">
+  <path d="M70 116c2-12 10-18 19-18s17 6 19 18"/>
+  <path d="M108 116c2-12 10-18 19-18s17 6 19 18"/>
+</g>
+<path d="M91 183v19l17-12" fill="#f7f8f8"/>
 </svg>
