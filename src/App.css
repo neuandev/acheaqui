@@ -2083,3 +2083,39 @@ input:focus-visible {
     font-size: 11px;
   }
 }
+
+
+/* Mascote oficial: a mesma identidade aparece no destaque e nos balões do chat. */
+.hero-mascote {
+  overflow: visible;
+  background: radial-gradient(circle, #ffffff 0%, #f2f8ff 72%, #e4f0ff 100%);
+}
+
+.mascote-ilustracao {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+  overflow: visible;
+  filter: drop-shadow(0 8px 8px rgba(20, 75, 150, .12));
+}
+
+.avatar-mensagem img {
+  display: block;
+  width: 25px;
+  height: 27px;
+  object-fit: contain;
+}
+
+.mensagem-boas-vindas .avatar-mensagem img {
+  width: 28px;
+  height: 30px;
+}
+
+@media (max-width: 640px) {
+  .mascote-ilustracao {
+    width: 100%;
+    height: 100%;
+  }
+}
