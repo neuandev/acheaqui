@@ -1458,3 +1458,21 @@ input:focus-visible {
     min-height: 210px;
   }
 }
+
+
+/* Ajuste mobile: mantém o mascote totalmente encaixado no círculo. */
+@media (max-width: 640px) {
+  .hero-mascote {
+    display: grid;
+    place-items: center;
+  }
+
+  .hero-mascote .mascote-ilustracao {
+    width: 88%;
+    height: 88%;
+    max-width: 88%;
+    max-height: 88%;
+    object-fit: contain;
+    object-position: center;
+  }
+}
