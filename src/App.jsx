@@ -214,9 +214,9 @@ function App() {
             </form>
 
             {historico.length === 0 && !carregando && (
-              <div className="sugestao-pergunta">
-                <span className="sugestao-icone" aria-hidden="true">♟</span>
-                <span>Experimente perguntar sobre saúde, educação ou serviços municipais.</span>
+              <div className="mensagem mensagem-assistente mensagem-boas-vindas" aria-live="polite">
+                <span className="avatar-mensagem" aria-hidden="true">🤖</span>
+                <p>Olá! Sou o assistente virtual do AcheAqui. Posso ajudar você a encontrar secretarias, unidades de saúde, escolas e serviços públicos de Banabuiú.</p>
               </div>
             )}
 
