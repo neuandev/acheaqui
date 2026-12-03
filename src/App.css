@@ -1868,3 +1868,218 @@ input:focus-visible {
     min-height: 210px;
   }
 }
+
+
+/* Hero final: alinhamento e hierarquia visual da referência aprovada. */
+.hero {
+  grid-template-columns: 205px minmax(0, 1fr);
+  min-height: 292px;
+  gap: 22px;
+  padding: 24px 28px;
+  align-items: center;
+  border-radius: 22px;
+}
+
+.hero-mascote {
+  width: 184px;
+  height: 184px;
+  border: 8px solid rgba(68, 143, 244, .14);
+  background: radial-gradient(circle at 36% 28%, #ffffff 0%, #f4f9ff 62%, #dcecff 100%);
+  box-shadow: inset 0 0 0 1px #c7defe, 0 14px 30px rgba(40, 104, 192, .12);
+}
+
+.mascote-ilustracao {
+  display: block;
+  width: 218px;
+  max-width: 125%;
+  height: 205px;
+  overflow: visible;
+  filter: drop-shadow(0 8px 8px rgba(20, 75, 150, .13));
+}
+
+.mascote-orbita {
+  top: -7px;
+  left: 48%;
+  font-size: 24px;
+}
+
+.mascote-pin {
+  right: -12px;
+  bottom: 8px;
+  width: 39px;
+  height: 39px;
+  font-size: 18px;
+}
+
+.hero-conteudo {
+  max-width: 100%;
+}
+
+.sobretitulo {
+  margin-bottom: 5px;
+  font-size: 9px;
+  letter-spacing: 1.4px;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 2.65vw, 38px);
+  line-height: 1.14;
+  letter-spacing: -1.15px;
+}
+
+.hero-descricao {
+  margin: 7px 0 15px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.chat-form {
+  min-height: 49px;
+  gap: 8px;
+  padding: 4px 5px 4px 13px;
+  border-radius: 14px;
+}
+
+.chat-form input {
+  font-size: 13px;
+}
+
+.chat-form button {
+  min-height: 41px;
+  padding: 0 20px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.sugestao-chat {
+  min-height: 43px;
+  margin-top: 12px;
+  padding: 10px 17px;
+  border-radius: 17px;
+  font-size: 12px;
+}
+
+.sugestao-chat span {
+  font-size: 15px;
+}
+
+.mensagem-boas-vindas {
+  display: flex;
+  max-width: 88%;
+  align-items: center;
+  gap: 10px;
+  margin-top: 11px;
+}
+
+.mensagem-boas-vindas .avatar-mensagem {
+  display: grid;
+  width: 35px;
+  height: 35px;
+  flex: 0 0 35px;
+  place-items: center;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  color: #ffffff;
+  background: linear-gradient(145deg, #1686ee, #064ca8);
+  box-shadow: 0 3px 9px rgba(13, 81, 164, .16);
+  font-size: 17px;
+}
+
+.mensagem-boas-vindas p {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 13px 13px 13px 4px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 980px) {
+  .hero {
+    grid-template-columns: 155px minmax(0, 1fr);
+    min-height: 280px;
+    gap: 17px;
+    padding: 22px;
+  }
+
+  .hero-mascote {
+    width: 145px;
+    height: 145px;
+  }
+
+  .mascote-ilustracao {
+    width: 175px;
+    height: 165px;
+  }
+
+  .hero h1 {
+    font-size: clamp(27px, 3.3vw, 34px);
+  }
+
+  .mensagem-boas-vindas {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    gap: 12px;
+    padding: 20px 16px;
+    text-align: center;
+  }
+
+  .hero-mascote {
+    width: 116px;
+    height: 116px;
+  }
+
+  .mascote-ilustracao {
+    width: 142px;
+    height: 135px;
+  }
+
+  .mascote-orbita {
+    top: -8px;
+  }
+
+  .mascote-pin {
+    width: 31px;
+    height: 31px;
+    right: -7px;
+    bottom: 4px;
+    font-size: 14px;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .hero-descricao {
+    margin: 7px 0 13px;
+    font-size: 12px;
+  }
+
+  .chat-form {
+    min-height: 48px;
+  }
+
+  .chat-form button {
+    width: auto;
+    min-height: 38px;
+    padding: 0 14px;
+  }
+
+  .sugestao-chat {
+    margin: 11px auto 0;
+  }
+
+  .mensagem-boas-vindas {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .mensagem-boas-vindas p {
+    font-size: 11px;
+  }
+}
