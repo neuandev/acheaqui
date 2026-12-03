@@ -171,7 +171,7 @@ function App() {
       <header className="cabecalho">
         <div className="cabecalho-conteudo">
           <a className="marca" href="#inicio" aria-label="AcheAqui — início">
-            <span className="marca-icone" aria-hidden="true"><img src="/robo-acheaqui.svg" alt="" /></span>
+            <span className="marca-icone" aria-hidden="true"><img src="/acheaqui-robo-original.png" alt="" /></span>
             <span>
               <strong>AcheAqui</strong>
               <small>Guia de Serviços Municipais — Banabuiú</small>
@@ -184,7 +184,7 @@ function App() {
       <main id="inicio">
         <section className="hero" aria-labelledby="titulo-boas-vindas">
           <div className="hero-mascote" aria-hidden="true">
-            <img className="mascote-ilustracao" src="/robo-acheaqui.svg" alt="" />
+            <img className="mascote-ilustracao" src="/acheaqui-robo-original.png" alt="" />
           </div>
 
           <div className="hero-conteudo">
@@ -224,7 +224,7 @@ function App() {
 
             {historico.length === 0 && !carregando && (
               <div className="mensagem mensagem-assistente mensagem-boas-vindas" aria-live="polite">
-                <span className="avatar-mensagem" aria-hidden="true"><img src="/robo-acheaqui.svg" alt="" /></span>
+                <span className="avatar-mensagem" aria-hidden="true"><img src="/acheaqui-robo-original.png" alt="" /></span>
                 <p>Olá! Sou o assistente virtual do AcheAqui. Posso ajudar você a encontrar secretarias, unidades de saúde, escolas e serviços públicos de Banabuiú.</p>
               </div>
             )}
@@ -233,13 +233,13 @@ function App() {
               <div className="conversa" aria-live="polite" aria-label="Conversa com o assistente">
                 {historico.map((mensagem, indice) => (
                   <div className={`mensagem ${mensagem.role === 'user' ? 'mensagem-usuario' : 'mensagem-assistente'}`} key={indice}>
-                    {mensagem.role === 'assistant' && <span className="avatar-mensagem" aria-hidden="true"><img src="/robo-acheaqui.svg" alt="" /></span>}
+                    {mensagem.role === 'assistant' && <span className="avatar-mensagem" aria-hidden="true"><img src="/acheaqui-robo-original.png" alt="" /></span>}
                     <p>{mensagem.content}</p>
                   </div>
                 ))}
                 {carregando && (
                   <div className="mensagem mensagem-assistente" role="status">
-                    <span className="avatar-mensagem" aria-hidden="true"><img src="/robo-acheaqui.svg" alt="" /></span>
+                    <span className="avatar-mensagem" aria-hidden="true"><img src="/acheaqui-robo-original.png" alt="" /></span>
                     <p>Estou consultando os registros do AcheAqui<span className="pontos-carregando">...</span></p>
                   </div>
                 )}
