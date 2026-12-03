@@ -1230,3 +1230,348 @@ input:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Ajustes de composição para aproximar a interface da referência visual aprovada. */
+.cabecalho-conteudo,
+.rodape-conteudo {
+  width: min(1440px, 94%);
+}
+
+.cabecalho-conteudo {
+  min-height: 108px;
+}
+
+.marca {
+  gap: 14px;
+}
+
+.marca-icone {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 36px;
+}
+
+.marca strong {
+  font-size: 34px;
+  letter-spacing: -1.4px;
+}
+
+.marca small {
+  font-size: 13px;
+}
+
+.cabecalho-frase {
+  font-size: 14px;
+}
+
+.app main {
+  width: min(1440px, 94%);
+  padding-top: 22px;
+  padding-bottom: 30px;
+}
+
+.hero {
+  grid-template-columns: 220px minmax(0, 1fr);
+  min-height: 315px;
+  gap: 28px;
+  padding: 38px 40px;
+  border-radius: 24px;
+}
+
+.hero-mascote {
+  width: 190px;
+  height: 190px;
+}
+
+.mascote-robo {
+  font-size: 104px;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 3.2vw, 42px);
+}
+
+.hero-descricao {
+  margin-bottom: 23px;
+  font-size: 15px;
+}
+
+.chat-form {
+  min-height: 60px;
+  border-radius: 17px;
+}
+
+.chat-form input {
+  font-size: 15px;
+}
+
+.chat-form button {
+  min-height: 46px;
+  padding-inline: 25px;
+  font-size: 15px;
+}
+
+.mensagem-boas-vindas {
+  max-width: 90%;
+  margin-top: 19px;
+}
+
+.mensagem-boas-vindas p {
+  padding: 13px 17px;
+  font-size: 13px;
+}
+
+.secao-servicos,
+.secao-registros,
+.consulta-orgaos {
+  margin-top: 16px;
+  padding: 27px 30px 30px;
+  border-radius: 22px;
+}
+
+.secao-cabecalho {
+  margin-bottom: 19px;
+}
+
+.secao-cabecalho h2 {
+  font-size: 21px;
+}
+
+.secao-simbolo {
+  width: 38px;
+  height: 38px;
+  flex-basis: 38px;
+  border-radius: 12px;
+  font-size: 21px;
+}
+
+.busca-geral {
+  margin-bottom: 19px;
+}
+
+.busca-geral label {
+  font-size: 13px;
+}
+
+.busca-campo {
+  min-height: 48px;
+  border-radius: 12px;
+}
+
+.busca-campo input {
+  font-size: 14px;
+}
+
+.lista-servicos {
+  gap: 13px;
+}
+
+.cartao-servico {
+  min-height: 96px;
+  gap: 15px;
+  padding: 15px 17px;
+  border-radius: 16px;
+}
+
+.icone-servico {
+  width: 58px;
+  height: 58px;
+  flex-basis: 58px;
+  font-size: 30px;
+}
+
+.texto-servico {
+  gap: 6px;
+}
+
+.texto-servico strong {
+  font-size: 14px;
+}
+
+.texto-servico small {
+  font-size: 11px;
+}
+
+.grade-registros {
+  gap: 14px;
+}
+
+.cartao-registro {
+  gap: 13px;
+  padding: 17px;
+  border-radius: 15px;
+}
+
+.registro-icone {
+  width: 42px;
+  height: 42px;
+  flex-basis: 42px;
+  border-radius: 13px;
+  font-size: 18px;
+}
+
+.registro-info h3 {
+  font-size: 13px;
+}
+
+.registro-info p {
+  font-size: 11px;
+}
+
+.registro-acoes button,
+.registro-acoes a {
+  font-size: 11px;
+}
+
+.assistente-status {
+  margin-top: 16px;
+  padding: 22px 26px;
+  border-radius: 20px;
+}
+
+.status-icone {
+  width: 48px;
+  height: 48px;
+  flex-basis: 48px;
+}
+
+.assistente-status h2 {
+  font-size: 16px;
+}
+
+.assistente-status p {
+  font-size: 12px;
+}
+
+.status-online {
+  font-size: 11px;
+}
+
+.rodape-conteudo {
+  min-height: 70px;
+}
+
+.rodape p,
+.rodape a {
+  font-size: 11px;
+}
+
+@media (max-width: 980px) {
+  .hero {
+    grid-template-columns: 160px minmax(0, 1fr);
+    padding: 28px;
+  }
+
+  .hero-mascote {
+    width: 145px;
+    height: 145px;
+  }
+
+  .mascote-robo {
+    font-size: 80px;
+  }
+}
+
+@media (max-width: 640px) {
+  .cabecalho-conteudo {
+    width: 92%;
+    min-height: 82px;
+  }
+
+  .marca-icone {
+    width: 42px;
+    height: 42px;
+    font-size: 25px;
+  }
+
+  .marca strong {
+    font-size: 25px;
+  }
+
+  .marca small {
+    font-size: 9px;
+  }
+
+  .app main {
+    width: 92%;
+    padding-top: 14px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    gap: 16px;
+    padding: 23px 17px;
+  }
+
+  .hero-mascote {
+    width: 112px;
+    height: 112px;
+  }
+
+  .mascote-robo {
+    font-size: 61px;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .hero-descricao {
+    font-size: 12px;
+  }
+
+  .mensagem-boas-vindas {
+    max-width: 100%;
+  }
+
+  .secao-servicos,
+  .secao-registros,
+  .consulta-orgaos {
+    padding: 18px 14px;
+  }
+
+  .secao-cabecalho h2 {
+    font-size: 14px;
+  }
+
+  .secao-simbolo {
+    width: 30px;
+    height: 30px;
+    flex-basis: 30px;
+    font-size: 16px;
+  }
+
+  .lista-servicos,
+  .grade-registros,
+  .lista-orgaos {
+    grid-template-columns: 1fr;
+  }
+
+  .cartao-servico {
+    min-height: 78px;
+  }
+
+  .icone-servico {
+    width: 46px;
+    height: 46px;
+    flex-basis: 46px;
+    font-size: 24px;
+  }
+
+  .texto-servico strong {
+    font-size: 12px;
+  }
+
+  .texto-servico small {
+    font-size: 10px;
+  }
+
+  .rodape-conteudo {
+    width: 92%;
+    min-height: 65px;
+  }
+}
